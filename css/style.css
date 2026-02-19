@@ -1,0 +1,667 @@
+:root {
+  --primary-sky: #0dcaf0;
+  --primary-blue: #0d6efd;
+  --deep-blue: #2645b4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f3f4f8;
+}
+
+.brand-link:hover {
+  text-shadow: 0 0 12px rgba(13, 202, 240, 0.7);
+}
+
+.navbar-nav .nav-link:hover::first-letter {
+  color: #ba2020;
+}
+.menuu{
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.divide{
+    border: 1px solid rgba(17, 179, 233, 0.5);
+}
+
+.social-sidebar {
+  position: fixed;
+  right: 1rem;
+  top: 28%;
+  z-index: 1030;
+}
+.btt{
+  background-color: rgba(13, 202, 240, 0.78);
+  color:white;
+}
+   
+.btt:hover{
+  background-color: rgba(16, 202, 239, 0.78);
+  color:white;
+  transition: 0.4s;
+}
+.social-btn {
+  width: 54px;
+  height: 54px;
+  border-radius: 0.5rem;
+  background-color: #055b74;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  font-size: 2rem;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.social-btn:hover {
+  color: #fff;
+  background-color: #047191;
+  transform: translateX(-2px);
+  opacity: 0.9;
+}
+
+#tripCarousel {
+  height: 70vh;
+  max-height: 700px;
+}
+
+#tripCarousel .carousel-inner,
+#tripCarousel .carousel-item,
+.carousel-image {
+  height: 100%;
+}
+
+.carousel-image {
+  object-fit: cover;
+}
+
+.carousel-caption {
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  width: min(92%, 720px);
+  background: rgba(13, 202, 240, 0.45);
+  backdrop-filter: blur(2px);
+  border-radius: 0.6rem;
+  padding: 0.75rem 1rem;
+}
+/* welcome section */
+.welcome-strip {
+  background-color: rgba(13, 202, 240, 0.78)
+}
+.text{
+    color:white;
+}
+.wel{
+    padding-top:15px;
+    text-transform: uppercase;
+    background: linear-gradient(180deg, #f200ff, #0633fc);
+    -webkit-background-clip: text;           /* clips gradient to text shape */
+    -webkit-text-fill-color: transparent;   
+    background-clip: text;                    /* for Firefox */
+    color: transparent;   
+}
+.btncont{
+    color:rgb(43, 214, 237, 0.5); 
+    background-color: white;
+}
+.btncont:hover{
+    color:rgb(43, 214, 237, 0.5); 
+    background-color: rgb(227, 225, 225);
+    transition: 0.4s;
+}
+.welcome-title {
+  background: linear-gradient(180deg, #f000ff, #0034f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+/*  */
+
+.section-shell {
+  background-color: #b5ebf6;
+}
+
+.section-title {
+  padding: 1.1rem 0.8rem;
+  color: #eef9ff;
+  background: linear-gradient(180deg, #4f92a1, #3f7f8b);
+  font-size: clamp(1.4rem, 3vw, 3rem);
+}
+
+
+.city-btn:focus {
+  box-shadow: none;
+}
+
+/* First item white */
+.accordion-item:first-child .accordion-button {
+    background-color: rgb(255, 255, 255);   /* white for first row */
+                /* text color */
+}
+
+/* Rest items gray */
+.accordion-item:not(:first-child) .accordion-button {
+    background:linear-gradient(180deg, #e9ecef, white ); /* gray like Bootstrap secondary bg */
+        
+        
+}
+.accordion-body{
+  background: linear-gradient(180deg, #e9ecef, white );
+}
+
+.city-btn {
+  color: #7768ff;
+  letter-spacing: 0.02em;
+}
+
+.city-btn:not(.collapsed) {
+  background-color: #fff;
+  color: #5554a8;
+  box-shadow: none;
+}
+
+
+/*  */
+.translator-body {
+  background-color: #a6e1ee;
+}
+
+.translate-area {
+  resize: none;
+  border-radius: 0;
+  border: 0;
+  min-height: 180px;
+}
+
+.destination-banner {
+  background: url("./images/beirut.png") center/cover no-repeat;
+}
+
+.destination-overlay {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.15), rgba(13, 202, 240, 0.7));
+}
+
+.destination-overlay h2 {
+  color: #6d56c5;
+  letter-spacing: 0.02em;
+  font-size: clamp(1.4rem, 3vw, 3rem);
+}
+
+.destination-card {
+  border: 0;
+  border-radius: 0.35rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.destination-image {
+  height: 420px;
+  object-fit: cover;
+}
+.city-banner {
+  min-height: 280px;
+   position: relative;
+    background-image: url(../images/buildings.png);
+    height:350px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.grad{
+  background: linear-gradient(180deg, #f200ff, #0633fc);
+    -webkit-background-clip: text;           /* clips gradient to text shape */
+    -webkit-text-fill-color: transparent;   
+    background-clip: text;                    /* for Firefox */
+    color: transparent;   
+}
+
+.night-banner {
+  min-height: 280px;
+   position: relative;
+    background-image: url(../images/night.png);
+    height:350px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.thanks-strip {
+  background-color: #8fddea;
+}
+
+.thanks-strip h2 {
+  color: #6a54c9;
+  letter-spacing: 0.05em;
+}
+
+.appreciation-card {
+  min-height: 420px;
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s ease;
+}
+
+.appreciation-card h3 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+.appreciation-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(6,72,124,0.78), rgba(6,72,124,0.78));
+  opacity: 0.28;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.appreciation-card > * {
+  position: relative;
+  z-index: 1;
+  
+}
+
+.appreciation-card:hover::before {
+  opacity: 1;
+}
+
+.appreciation-card:hover {
+  transform: scale(0.96);
+}
+.card-date {
+  opacity: 0.9;
+  margin-bottom: 8rem;
+}
+
+.appreciation-person {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.card{
+  position: relative;
+}
+  .card::after{
+        content: "";
+        display: block;
+        width:0;
+        height:0;
+        top:0;
+        left:0;
+        background-color: rgb(79, 205, 255);
+        position:absolute;
+        transition: 1.6s;
+    }
+    .card:hover::after{
+        height:100%;
+        opacity: 0.3;
+        width: 100%;
+        
+    }
+      .card::before{
+        content: "";
+        display: block;
+        width:0;
+        height:0;
+       bottom:0;
+        right:0;
+        background-color: rgb(79, 205, 255);
+        position:absolute;
+        transition: 1.6s;
+    }
+    .card:hover::before{
+        height:100%;
+        opacity: 0.1;
+        width: 100%;
+        
+    }
+.appreciation-person img {
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  background: #fff;
+}
+
+.appreciation-person h4 {
+  font-size: 1.9rem;
+  margin: 0;
+}
+
+.appreciation-person p {
+  margin: 0;
+  font-size: 1.45rem;
+  opacity: 0.95;
+}
+
+.news-title {
+  color: #6a54c9;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.news-card {
+ background: linear-gradient(50deg, #a9cffb, #e3e8ff);
+  border: 2px solid #ece9ff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.news-card .col-lg-4 {
+  position: relative;
+  overflow: hidden;
+  perspective: 900px;
+}
+
+.news-card h3 {
+  font-size: clamp(1.6rem, 3vw, 3rem);
+  color: #11364a;
+}
+
+.news-date {
+  color: #28343d;
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.news-line {
+  width: 120px;
+  height: 5px;
+  border-radius: 3px;
+  margin-bottom: 1rem;
+}
+
+.line-blue {
+  background: #2d9cff;
+}
+
+.line-red {
+  background: #e84b61;
+}
+
+.line-green {
+  background: #8fcf39;
+}
+
+.line-gold {
+  background: #cfbf45;
+}
+
+.news-copy {
+  font-size: 15px;
+  font-weight: 500;
+  color: #202c34;
+  margin-bottom: 1.2rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+.news-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.news-tags span {
+  background: #cfd5dd;
+  color: #1d2d38;
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.2rem;
+  font-size: 0.95rem;
+}
+
+.news-image {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  object-fit: cover;
+  transform-origin: right center;
+  transform: rotateY(-10deg) scale(1.06);
+  clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%);
+  transition: transform 0.45s ease;
+}
+
+.news-card .col-lg-4:not(.order-lg-1) .news-image {
+  transform-origin: left center;
+  transform: rotateY(8deg) scale(1.06);
+  clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.news-card:hover .news-image {
+  transform: rotateY(-6deg) scale(1.1);
+}
+
+.news-card:hover .col-lg-4:not(.order-lg-1) .news-image {
+  transform: rotateY(6deg) scale(1.1);
+}
+
+@media (min-width: 992px) {
+  .news-card .row {
+    min-height: 360px;
+  }
+
+  .news-card .col-lg-8 {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.join-card {
+  background: #fff;
+  border: 2px solid #e7e4ff;
+  border-radius: 0.6rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+}
+
+.join-card h3 {
+  color: #28b9de;
+  font-size: clamp(1.3rem, 2.5vw, 2.4rem);
+  margin-bottom: 1rem;
+}
+
+.icon-tile {
+  display: inline-grid;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  border-radius: 1rem;
+  background: #000000;
+  color: #1f2937;
+  font-size: 3rem;
+  box-shadow: inset 0 0 0 2px rgba(17, 24, 39, 0.08);
+  margin-bottom: 0.7rem;
+  transition: transform 0.5s ease;
+}
+.icon-tile:hover{
+  transform: scale(0.79);
+  opacity: 0.89;
+ 
+}
+
+.icon-tile.bi-twitter,
+.icon-tile.bi-twitter-x {
+  color: #1d9bf0;
+}
+
+.icon-tile.bi-whatsapp {
+  color: #25d366;
+}
+
+.icon-tile.bi-linkedin {
+  color: #0a66c2;
+}
+
+.icon-tile.bi-instagram {
+  color: #e4405f;
+}
+.join-card a {
+  color: #28b9de;
+  font-size: 1.85rem;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.login-modal {
+  border: 0;
+  overflow: hidden;
+}
+
+.login-modal-header {
+  background: #10bfe7;
+  color: #fff;
+  border-bottom: 0;
+}
+
+.login-input {
+  border: 2px solid #10bfe7;
+}
+
+.login-input:focus {
+  border-color: #10bfe7;
+  box-shadow: 0 0 0 0.15rem rgba(16, 191, 231, 0.2);
+}
+
+.form-check-input:checked {
+  background-color: #10bfe7;
+  border-color: #10bfe7;
+}
+
+.site-footer {
+  background: linear-gradient(180deg, #11b6e4, #0ea2d0);
+  color: #d4f5ff;
+}
+
+.footer-head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  justify-content: center;
+}
+
+.footer-head img {
+  border-radius: 50%;
+  box-shadow: 2px 5px 20px rgba(255, 255, 255, 0.7);
+}
+.footer-head:hover img {
+  transform: scale(0.9);
+  transition: 0.4s;
+}
+
+.site-footer h3 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.site-footer hr {
+  border-color: rgba(214, 247, 255, 0.5);
+}
+
+.site-footer p {
+  text-align: center;
+  margin-left: 80px;
+  margin-bottom: 0.5rem;
+  font-size: 1.35rem;
+}
+
+@media (max-width: 991.98px) {
+  .nav-actions {
+    flex-wrap: wrap;
+    margin-top: 0.75rem;
+  }
+
+  .nav-actions .form-control {
+    min-width: 180px;
+  }
+
+  .social-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 1.7rem;
+  }
+
+  .appreciation-person h4 {
+    font-size: 1.5rem;
+  }
+
+  .appreciation-person p,
+  .join-card a,
+  .site-footer p {
+    font-size: 1.1rem;
+  }
+
+  .site-footer h3 {
+    font-size: 1.4rem;
+  }
+
+  .news-image,
+  .news-card .col-lg-4:not(.order-lg-1) .news-image,
+  .news-card:hover .news-image,
+  .news-card:hover .col-lg-4:not(.order-lg-1) .news-image {
+    transform: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+  #tripCarousel {
+    height: 54vh;
+    max-height: 460px;
+  }
+
+  .carousel-caption {
+    bottom: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #tripCarousel {
+    height: 42vh;
+    max-height: 320px;
+  }
+
+  .carousel-caption h3 {
+    font-size: 1rem;
+  }
+
+  .carousel-caption p {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .social-sidebar {
+    right: 0.4rem;
+    top: 35%;
+  }
+
+  .social-btn {
+    width: 42px;
+    height: 42px;
+    font-size: 1.45rem;
+  }
+
+  .destination-image {
+    height: 280px;
+  }
+
+  .night-banner {
+    min-height: 200px;
+  }
+
+  .appreciation-card {
+    min-height: 360px;
+  }
+
+  .card-date {
+    margin-bottom: 5rem;
+  }
+}
